@@ -31,3 +31,23 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Terraform generated files and state
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.*
+terraform/*.tfstate
+terraform/*.tfstate.*
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+config
+
+# Docker image archives
+*.tar
+
+# SSH private keys
+*.pem
+id_rsa
+rajath_ec2
